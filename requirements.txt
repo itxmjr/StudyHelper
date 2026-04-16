@@ -1,0 +1,12 @@
+python-dotenv
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+imaplib2
+PyPDF2
+python-docx
+pandas
+pillow
+numpy
+anthropic
+openai
